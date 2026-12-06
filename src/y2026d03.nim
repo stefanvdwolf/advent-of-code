@@ -4,7 +4,7 @@ import std/sets
 import std/sugar
 
 import ./common/vec
-import ./common/combinations
+import ./common/sequtils
 
 const points = collect:
   for r, line in pairs(staticRead("../inputs/202603.txt").strip().splitLines()):
